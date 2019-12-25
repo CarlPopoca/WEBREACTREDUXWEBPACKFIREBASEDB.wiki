@@ -22,7 +22,7 @@ Modifique el archivo firebase.json de la siguiente manera para ambiente de desar
 	}
 
 
-Modifique de el archivo firebase.json de la siguiente manera para el despliegue en producción:
+Modifique el archivo firebase.json de la siguiente manera para el despliegue en producción:
 
 	{
 	  "hosting": {
