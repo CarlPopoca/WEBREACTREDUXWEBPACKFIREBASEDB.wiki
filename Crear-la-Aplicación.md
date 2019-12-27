@@ -118,12 +118,14 @@ Agregue lo siguiente al archivo index.html:
            <script src="dist/main.js" charset="utf-8"></script>
         </body>
       </html>
-	
-Abra el archivo package.json y agregue dentro de la sección scripts lo siguiente:
+
+Configuración del archivo package.json.
+
+Dentro de la sección scripts agregue los siguiente:
 
 	"start": "webpack-dev-server --mode development",
-	"build": "webpack --mode production"
-
+	"build": "webpack --mode production",
+	
 Integrar los cambios que se vayan haciendo al archivo main.js:
 
 	npx webpack -d
@@ -232,8 +234,3 @@ Copia el archivo index.html que se genero en la carpeta public y pegalo dentro d
 Ejecute los siguientes comando para instalar los componentes de Firebase que nos permitiran hacer peticiones y transacciones a la BD de firebase:
 
 	npm install firebase react-redux-firebase redux-firestore@latest --save 
-
-Ubica los archivos estáticos ejemplo HTML, CSS y JS en el directorio de implementación de tu app (el directorio predeterminado es “public”, pero cambialo por src) y 
-luego ejecuta este comando desde el directorio raíz de la app:
-
-	firebase deploy --only hosting:contactosreactredux
