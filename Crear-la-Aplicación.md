@@ -229,21 +229,7 @@ Agrega el nombre de tu sitio al archivo de configuración firebase.json. Despué
 	}
 
 
-Elimine el archivo index.html que se genero y en la carpeta src agregue uno con el mismo nombre y con el siguiente contenido:
-
-	<!DOCTYPE html>
-	<html lang="en" dir="ltr">
-	   <head>
-              <meta charset="utf-8">
-              <title>Aplicación de Contactos</title>
-           </head>
-	   <body>
-	      <div id="root">
-      
-	      </div>
-	      <script src="dist/main.js" charset="utf-8"></script>
-	  </body>
-	</html>
+Elimine el archivo index.html que se genero, y agregue en la carpeta public el que genero.
 
 Ejecute los siguientes comando para instalar los componentes de Firebase que nos permitiran hacer peticiones y transacciones a la BD de firebase:
 
