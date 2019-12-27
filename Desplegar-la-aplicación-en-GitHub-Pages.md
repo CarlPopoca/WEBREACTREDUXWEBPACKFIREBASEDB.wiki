@@ -8,6 +8,7 @@ Ingrese con su cuenta a GitHub y realice lo siguiente.
 
 Configuración del archivo package.json.
 
+
 Dentro de la sección scripts agregue los siguiente:
 
 	"predeploy": "npx webpack -d",
@@ -38,4 +39,6 @@ En un cmd vaya a la raiz de la aplicación y ejecute el siguiente comando para r
 	npm run deploy
 
 	Nota: Cuando termine se visualizara el mensaje Published
+
+La url de esta aplicación es https://carlpopoca.github.io/WEBREACTREDUXWEBPACKFIREBASEDBCONTACTOS.
 
