@@ -23,6 +23,12 @@ Instalar componentes de webpack localmente con el siguiente comando:
 
 	Nota: Tambien puede ejecutar el webpack cli de manera global con el comando npm i -g webpack-cli
 
+Instalar webpack y realizar la configuración en el proyecto:
+      
+        npx webpack-cli init
+
+        Nota: Se realizarán varias preguntas que nos llevaran a la creación del archivo webpack.config.js y más configuraciones.
+
 Instalar el componente que nos pasara el index html por default a la carpeta dist ejecute el siguiente comando:
 
 	npm install html-webpack-plugin
